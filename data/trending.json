@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:09:26.495Z",
+  "updated": "2026-12-03T03:22:32.291Z",
   "region": "EG",
   "sources": [
     {
@@ -11,102 +11,22 @@
       "tracks": [
         {
           "rank": 1,
-          "title": "Feel Like A Monster",
-          "artist": "John Michael Howell",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/482cf3cc9fcd21f7a201b5bfa97d15dc/250x250-000000-80-0-0.jpg",
-          "deezerId": 3580785501,
-          "link": "https://www.deezer.com/track/3580785501"
+          "title": "Back To Me",
+          "artist": "Naïka",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/6f633b47adbedc30c09bbbc8c94ed405/250x250-000000-80-0-0.jpg",
+          "deezerId": 4392165351,
+          "link": "https://www.deezer.com/track/4392165351"
         },
         {
           "rank": 2,
-          "title": "Queen & Poet",
-          "artist": "John Michael Howell",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/2f325d9c7f688303de3161f0d7a19f19/250x250-000000-80-0-0.jpg",
-          "deezerId": 4005529321,
-          "link": "https://www.deezer.com/track/4005529321"
+          "title": "Mahragan El Shetan Byaol Llabd",
+          "artist": "Sadat",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/ffd55124320b415851fd4c92342acf3f/250x250-000000-80-0-0.jpg",
+          "deezerId": 1506864022,
+          "link": "https://www.deezer.com/track/1506864022"
         },
         {
           "rank": 3,
-          "title": "Hero",
-          "artist": "John Michael Howell",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/0b2897e9b4329a1cdf1f6546804b1754/250x250-000000-80-0-0.jpg",
-          "deezerId": 3651568432,
-          "link": "https://www.deezer.com/track/3651568432"
-        },
-        {
-          "rank": 4,
-          "title": "Medusa",
-          "artist": "John Michael Howell",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/094067e142d787201d6e70e8127b994c/250x250-000000-80-0-0.jpg",
-          "deezerId": 3995389891,
-          "link": "https://www.deezer.com/track/3995389891"
-        },
-        {
-          "rank": 5,
-          "title": "Pause flow (A suivre RMX)",
-          "artist": "IGAREC BEATS",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/283f97fda95029bd9f318dc37b2e481e/250x250-000000-80-0-0.jpg",
-          "deezerId": 3534426661,
-          "link": "https://www.deezer.com/track/3534426661"
-        },
-        {
-          "rank": 6,
-          "title": "Pause flow (Banda RMX)",
-          "artist": "IGAREC BEATS",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/aca438b9365e71d4a709ab7c70c2a6ad/250x250-000000-80-0-0.jpg",
-          "deezerId": 3585416461,
-          "link": "https://www.deezer.com/track/3585416461"
-        },
-        {
-          "rank": 7,
-          "title": "Pause flow (Doza RMX)",
-          "artist": "IGAREC BEATS",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/91e1923c3b31bbb88982e8a3db574606/250x250-000000-80-0-0.jpg",
-          "deezerId": 3637679912,
-          "link": "https://www.deezer.com/track/3637679912"
-        },
-        {
-          "rank": 8,
-          "title": "Story of a Warrior",
-          "artist": "John Michael Howell",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/63135cc38c85d317f2ade61f4594de05/250x250-000000-80-0-0.jpg",
-          "deezerId": 4057555601,
-          "link": "https://www.deezer.com/track/4057555601"
-        },
-        {
-          "rank": 9,
-          "title": "عيال جديدة لانج",
-          "artist": "حمو المرشدي",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/5905dc404918bc576ee6b2ee72c1b1fd/250x250-000000-80-0-0.jpg",
-          "deezerId": 4094181321,
-          "link": "https://www.deezer.com/track/4094181321"
-        },
-        {
-          "rank": 10,
-          "title": "Leaning",
-          "artist": "Lithe",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/5c0ed34073bb2760cd21710695d97f2f/250x250-000000-80-0-0.jpg",
-          "deezerId": 4323794962,
-          "link": "https://www.deezer.com/track/4323794962"
-        },
-        {
-          "rank": 11,
-          "title": "Wagwan",
-          "artist": "YoungBoy Never Broke Again",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/9bc065eeb5145d266e5a3eb14bf055f2/250x250-000000-80-0-0.jpg",
-          "deezerId": 1853412297,
-          "link": "https://www.deezer.com/track/1853412297"
-        },
-        {
-          "rank": 12,
-          "title": "Cannonball (feat. Don Toliver)",
-          "artist": "Lithe",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/00cfcb37767537e746f85ac7fe217210/250x250-000000-80-0-0.jpg",
-          "deezerId": 3465740551,
-          "link": "https://www.deezer.com/track/3465740551"
-        },
-        {
-          "rank": 13,
           "title": "Everything I Wanted",
           "artist": "Armin van Buuren",
           "thumb": "https://cdn-images.dzcdn.net/images/cover/bf52d8c5c6c149732ffb569c0584f0d9/250x250-000000-80-0-0.jpg",
@@ -114,60 +34,140 @@
           "link": "https://www.deezer.com/track/3493099181"
         },
         {
-          "rank": 14,
-          "title": "صباحك بيور",
+          "rank": 4,
+          "title": "Tennessee",
+          "artist": "Hans Zimmer",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/fe9f2f1290275e57df54a32e18d31471/250x250-000000-80-0-0.jpg",
+          "deezerId": 3598719,
+          "link": "https://www.deezer.com/track/3598719"
+        },
+        {
+          "rank": 5,
+          "title": "don't wanna be here",
+          "artist": "Naits",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/e757d0921c8ff5a4a651cd140eae189f/250x250-000000-80-0-0.jpg",
+          "deezerId": 3588584361,
+          "link": "https://www.deezer.com/track/3588584361"
+        },
+        {
+          "rank": 6,
+          "title": "Le lac",
+          "artist": "Julien Doré",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/a587dce212f2d74edeecbb40a6f4fc32/250x250-000000-80-0-0.jpg",
+          "deezerId": 132479808,
+          "link": "https://www.deezer.com/track/132479808"
+        },
+        {
+          "rank": 7,
+          "title": "Wagwan",
+          "artist": "YoungBoy Never Broke Again",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/9bc065eeb5145d266e5a3eb14bf055f2/250x250-000000-80-0-0.jpg",
+          "deezerId": 1853412297,
+          "link": "https://www.deezer.com/track/1853412297"
+        },
+        {
+          "rank": 8,
+          "title": "عيال جديدة لانج",
           "artist": "حمو المرشدي",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/be0375f028ae1bdf56db1158844028d8/250x250-000000-80-0-0.jpg",
-          "deezerId": 4054671321,
-          "link": "https://www.deezer.com/track/4054671321"
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/5905dc404918bc576ee6b2ee72c1b1fd/250x250-000000-80-0-0.jpg",
+          "deezerId": 4094181321,
+          "link": "https://www.deezer.com/track/4094181321"
+        },
+        {
+          "rank": 9,
+          "title": "Self Control",
+          "artist": "Laura Branigan",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/e8d7d2bb9f156110a5be3734c246c99a/250x250-000000-80-0-0.jpg",
+          "deezerId": 4288159,
+          "link": "https://www.deezer.com/track/4288159"
+        },
+        {
+          "rank": 10,
+          "title": "Runaway",
+          "artist": "Kanye West",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/742aba8510ba803bea51d304cf2ca786/250x250-000000-80-0-0.jpg",
+          "deezerId": 7667065,
+          "link": "https://www.deezer.com/track/7667065"
+        },
+        {
+          "rank": 11,
+          "title": "3Agoz Bs Reyady",
+          "artist": "حمو المرشدي",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/7048bdb97c7bf6bcc51d79acd6558c7f/250x250-000000-80-0-0.jpg",
+          "deezerId": 4336123202,
+          "link": "https://www.deezer.com/track/4336123202"
+        },
+        {
+          "rank": 12,
+          "title": "I Knew and Will Forever Know",
+          "artist": "Lacrimas Profundere",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/9cf47d8c405eacf5af6dfa79618efff4/250x250-000000-80-0-0.jpg",
+          "deezerId": 646711102,
+          "link": "https://www.deezer.com/track/646711102"
+        },
+        {
+          "rank": 13,
+          "title": "Higher Love",
+          "artist": "Kygo",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/5f45ec14c6cc67e1428a60e3548be46c/250x250-000000-80-0-0.jpg",
+          "deezerId": 701281342,
+          "link": "https://www.deezer.com/track/701281342"
+        },
+        {
+          "rank": 14,
+          "title": "Waiting",
+          "artist": "Dash Berlin",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/43df6c05d984e6a45fe8734fd5edd4d9/250x250-000000-80-0-0.jpg",
+          "deezerId": 1154899372,
+          "link": "https://www.deezer.com/track/1154899372"
         },
         {
           "rank": 15,
-          "title": "متجمعين كلكوا",
-          "artist": "Ahmed Moza",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/ade65b47b1f8ade4f4b5fb82c8492fd0/250x250-000000-80-0-0.jpg",
-          "deezerId": 4139510011,
-          "link": "https://www.deezer.com/track/4139510011"
+          "title": "Cannonball (feat. Don Toliver)",
+          "artist": "Lithe",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/00cfcb37767537e746f85ac7fe217210/250x250-000000-80-0-0.jpg",
+          "deezerId": 3465740551,
+          "link": "https://www.deezer.com/track/3465740551"
         },
         {
           "rank": 16,
-          "title": "alfr7a bkam",
-          "artist": "عربي الصغير",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/f9128d40aa7e9d5b7a22ce1e96d606dc/250x250-000000-80-0-0.jpg",
-          "deezerId": 915450172,
-          "link": "https://www.deezer.com/track/915450172"
+          "title": "لاعبت الكبار",
+          "artist": "حمو المرشدي",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/cbb5f9a0779d5113d30e60ef4c231be5/250x250-000000-80-0-0.jpg",
+          "deezerId": 4271248202,
+          "link": "https://www.deezer.com/track/4271248202"
         },
         {
           "rank": 17,
-          "title": "Mabahrbsh",
-          "artist": "Muslim",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/82df56ce84bdd600dd575ff1270bb81e/250x250-000000-80-0-0.jpg",
-          "deezerId": 1679639957,
-          "link": "https://www.deezer.com/track/1679639957"
+          "title": "Superstar (feat. Matthew Santos)",
+          "artist": "Lupe Fiasco",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/7a7c58a54f374caa83071f75accec541/250x250-000000-80-0-0.jpg",
+          "deezerId": 663451,
+          "link": "https://www.deezer.com/track/663451"
         },
         {
           "rank": 18,
-          "title": "Coupe",
-          "artist": "Pop Smoke",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/f1979bf0c2c367d7ba31eadc3d1afeba/250x250-000000-80-0-0.jpg",
-          "deezerId": 3529769281,
-          "link": "https://www.deezer.com/track/3529769281"
+          "title": "The Prophecy",
+          "artist": "Howard Shore",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/c8e0799a199841a8181ca524373869bb/250x250-000000-80-0-0.jpg",
+          "deezerId": 14628815,
+          "link": "https://www.deezer.com/track/14628815"
         },
         {
           "rank": 19,
-          "title": "Seneen",
-          "artist": "TUL8TE",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/f395d0957f83ec9c24dff879e8023696/250x250-000000-80-0-0.jpg",
-          "deezerId": 3762925162,
-          "link": "https://www.deezer.com/track/3762925162"
+          "title": "Paris-Seychelles",
+          "artist": "Julien Doré",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/b4b1caef7426c5f7c240c5dc8976cb8a/250x250-000000-80-0-0.jpg",
+          "deezerId": 70785260,
+          "link": "https://www.deezer.com/track/70785260"
         },
         {
           "rank": 20,
-          "title": "Ana 3ashry W Ento Kolko Ebrahim",
-          "artist": "Ahmed Moza",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/a03a5243b36568e5504db3822c832c3d/250x250-000000-80-0-0.jpg",
-          "deezerId": 4162491852,
-          "link": "https://www.deezer.com/track/4162491852"
+          "title": "Omry Maak",
+          "artist": "Angham",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/903669ffb2818115f3bdf64ecad3f9b2/250x250-000000-80-0-0.jpg",
+          "deezerId": 81103266,
+          "link": "https://www.deezer.com/track/81103266"
         }
       ]
     },
@@ -222,24 +222,24 @@
         },
         {
           "rank": 7,
+          "title": "Wlad ElHalal",
+          "artist": "Tamer Ashour",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/1e/cd/a11ecd2f-ee9c-16f9-b38d-e760b43afc2a/619165335423.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/wlad-elhalal/6792757012?i=6792757021"
+        },
+        {
+          "rank": 8,
           "title": "Sebeeny",
           "artist": "TUL8TE",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/8e/25/278e255b-a3a7-9a10-8a1f-ae8f5acfa8ef/cover.jpg/300x300bb.jpg",
           "link": "https://music.apple.com/eg/album/sebeeny/6835545591?i=6835545736"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "حبيبى امستمع",
           "artist": "Hamo El Morshedy",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/2e/79/fb2e79cd-c96f-1db3-1a3d-1a150abb496f/6221217057012_Artwork.jpg/300x300bb.jpg",
           "link": "https://music.apple.com/eg/album/%D8%AD%D8%A8%D9%8A%D8%A8%D9%89-%D8%A7%D9%85%D8%B3%D8%AA%D9%85%D8%B9/6832012484?i=6832012486"
-        },
-        {
-          "rank": 9,
-          "title": "Wlad ElHalal",
-          "artist": "Tamer Ashour",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/1e/cd/a11ecd2f-ee9c-16f9-b38d-e760b43afc2a/619165335423.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/wlad-elhalal/6792757012?i=6792757021"
         },
         {
           "rank": 10,
@@ -257,10 +257,10 @@
         },
         {
           "rank": 12,
-          "title": "Men Gheir Kalam",
-          "artist": "TUL8TE",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/2f/73/2d2f739c-eb8c-fd9e-c67a-f7704d3fb66e/cover.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/men-gheir-kalam/6797576792?i=6797576801"
+          "title": "AMARA",
+          "artist": "Lege-Cy & POLYYY",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/ac/b2/b0acb2c3-9fbd-6a5f-fd27-a484295adb4b/6221217032781_Artwork.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/amara/6815736793?i=6815736795"
         },
         {
           "rank": 13,
@@ -271,24 +271,24 @@
         },
         {
           "rank": 14,
-          "title": "AMARA",
-          "artist": "Lege-Cy & POLYYY",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/ac/b2/b0acb2c3-9fbd-6a5f-fd27-a484295adb4b/6221217032781_Artwork.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/amara/6815736793?i=6815736795"
-        },
-        {
-          "rank": 15,
-          "title": "اركب الدبابه",
-          "artist": "Hamo El Morshedy",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/d6/c1/f7d6c105-d70a-aa47-f9a4-2b273c579498/6221216993755_Artwork.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/%D8%A7%D8%B1%D9%83%D8%A8-%D8%A7%D9%84%D8%AF%D8%A8%D8%A7%D8%A8%D9%87/6799391412?i=6799391413"
-        },
-        {
-          "rank": 16,
           "title": "3alam Kadaba (From The TV Series Ma Trah Lays Kama Ybdo)",
           "artist": "Lege-Cy",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/cd/c1/c6cdc191-22a6-6395-7a3d-e28865940c38/25UM1IM22988.rgb.jpg/300x300bb.jpg",
           "link": "https://music.apple.com/eg/album/3alam-kadaba-from-the-tv-series-ma-trah-lays-kama-ybdo/1834402793?i=1834403065"
+        },
+        {
+          "rank": 15,
+          "title": "Men Gheir Kalam",
+          "artist": "TUL8TE",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/2f/73/2d2f739c-eb8c-fd9e-c67a-f7704d3fb66e/cover.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/men-gheir-kalam/6797576792?i=6797576801"
+        },
+        {
+          "rank": 16,
+          "title": "اركب الدبابه",
+          "artist": "Hamo El Morshedy",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/d6/c1/f7d6c105-d70a-aa47-f9a4-2b273c579498/6221216993755_Artwork.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/%D8%A7%D8%B1%D9%83%D8%A8-%D8%A7%D9%84%D8%AF%D8%A8%D8%A7%D8%A8%D9%87/6799391412?i=6799391413"
         },
         {
           "rank": 17,
@@ -306,17 +306,17 @@
         },
         {
           "rank": 19,
-          "title": "Wala Ash Wala Kan",
-          "artist": "TUL8TE",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/2f/73/2d2f739c-eb8c-fd9e-c67a-f7704d3fb66e/cover.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/wala-ash-wala-kan/6797576792?i=6797577235"
-        },
-        {
-          "rank": 20,
           "title": "HASESS BIK",
           "artist": "Zaid Khaled & Nasser",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/c8/b1/0ac8b1a4-a758-66bd-5d81-814d257c8313/26UM1IM20600.rgb.jpg/300x300bb.jpg",
           "link": "https://music.apple.com/eg/album/hasess-bik/6813444889?i=6813445326"
+        },
+        {
+          "rank": 20,
+          "title": "Kelma",
+          "artist": "Ramy Sabry",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/86/6b/d6866b86-9c68-5488-ea5b-b406ce47ebfb/689860602922_cover.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/kelma/1833232028?i=1833232274"
         }
       ]
     }
