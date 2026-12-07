@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:49:20.996Z",
+  "updated": "2026-12-07T14:34:05.972Z",
   "region": "EG",
   "sources": [
     {
@@ -11,30 +11,70 @@
       "tracks": [
         {
           "rank": 1,
-          "title": "Not Allowed",
-          "artist": "Kapa Boy",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/98b22ce51d781741cc218524931ab8b0/250x250-000000-80-0-0.jpg",
-          "deezerId": 2729286381,
-          "link": "https://www.deezer.com/track/2729286381"
+          "title": "Roses et dentelles",
+          "artist": "Jeck",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/0734690338147f95fbd706a8a52b70bd/250x250-000000-80-0-0.jpg",
+          "deezerId": 4420857091,
+          "link": "https://www.deezer.com/track/4420857091"
         },
         {
           "rank": 2,
-          "title": "Hide",
-          "artist": "Dorian Concept",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/def98fdeee6b1001e9f2abcae2ff8694/250x250-000000-80-0-0.jpg",
-          "deezerId": 3331046601,
-          "link": "https://www.deezer.com/track/3331046601"
+          "title": "Mabahrbsh",
+          "artist": "Muslim",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/82df56ce84bdd600dd575ff1270bb81e/250x250-000000-80-0-0.jpg",
+          "deezerId": 1679639957,
+          "link": "https://www.deezer.com/track/1679639957"
         },
         {
           "rank": 3,
-          "title": "Victory Lap",
-          "artist": "Fred again..",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/a2d11ecbbf17e4a5f539124ac42ad714/250x250-000000-80-0-0.jpg",
-          "deezerId": 3413895391,
-          "link": "https://www.deezer.com/track/3413895391"
+          "title": "Everything I Wanted",
+          "artist": "Armin van Buuren",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/bf52d8c5c6c149732ffb569c0584f0d9/250x250-000000-80-0-0.jpg",
+          "deezerId": 3493099181,
+          "link": "https://www.deezer.com/track/3493099181"
         },
         {
           "rank": 4,
+          "title": "Kawkab Elnsyan",
+          "artist": "حمو المرشدي",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/bf90571f3a3877da64c487b94bd08965/250x250-000000-80-0-0.jpg",
+          "deezerId": 4212645972,
+          "link": "https://www.deezer.com/track/4212645972"
+        },
+        {
+          "rank": 5,
+          "title": "‎⁨هيفرد جناحه هقصقصه",
+          "artist": "حمو المرشدي",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/a02f3c62413158678d2eef1dd8569a65/250x250-000000-80-0-0.jpg",
+          "deezerId": 4417291281,
+          "link": "https://www.deezer.com/track/4417291281"
+        },
+        {
+          "rank": 6,
+          "title": "ANA HASSANA",
+          "artist": "ZIAD ZAZA",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/ab7400f7c662cdfca6e7e28bb922056c/250x250-000000-80-0-0.jpg",
+          "deezerId": 4439617861,
+          "link": "https://www.deezer.com/track/4439617861"
+        },
+        {
+          "rank": 7,
+          "title": "Self Control",
+          "artist": "Laura Branigan",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/e8d7d2bb9f156110a5be3734c246c99a/250x250-000000-80-0-0.jpg",
+          "deezerId": 4288159,
+          "link": "https://www.deezer.com/track/4288159"
+        },
+        {
+          "rank": 8,
+          "title": "Life Is Good (feat. Drake)",
+          "artist": "Future",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/b37cb4509f1e4bb8a4a4dfa5e55c4a8c/250x250-000000-80-0-0.jpg",
+          "deezerId": 847699482,
+          "link": "https://www.deezer.com/track/847699482"
+        },
+        {
+          "rank": 9,
           "title": "Shoft Kalam",
           "artist": "Marwan Pablo",
           "thumb": "https://cdn-images.dzcdn.net/images/cover/334c4ee30ce1a1fdae634c8677d0d34c/250x250-000000-80-0-0.jpg",
@@ -42,132 +82,92 @@
           "link": "https://www.deezer.com/track/4170855672"
         },
         {
-          "rank": 5,
-          "title": "Whistle - Brisa Roché",
-          "artist": "Brisa Roché",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/faab549476e7b53a679c8fbabeeb1ca6/250x250-000000-80-0-0.jpg",
-          "deezerId": 3772128,
-          "link": "https://www.deezer.com/track/3772128"
-        },
-        {
-          "rank": 6,
-          "title": "Clap Back",
-          "artist": "Ja Rule",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/644bc30fabec57f3dc33d39dcad09bcc/250x250-000000-80-0-0.jpg",
-          "deezerId": 24968591,
-          "link": "https://www.deezer.com/track/24968591"
-        },
-        {
-          "rank": 7,
-          "title": "ليه بنخبي و مش بنقول",
-          "artist": "TUL8TE",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/8a0cfa8420e6cf468a60c721bc5bdf3d/250x250-000000-80-0-0.jpg",
-          "deezerId": 2911085411,
-          "link": "https://www.deezer.com/track/2911085411"
-        },
-        {
-          "rank": 8,
-          "title": "Qesm El Shakawy",
-          "artist": "TUL8TE",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/86613d864df1ecdd194b4a50ff568f4a/250x250-000000-80-0-0.jpg",
-          "deezerId": 3220593901,
-          "link": "https://www.deezer.com/track/3220593901"
-        },
-        {
-          "rank": 9,
-          "title": "Space II",
-          "artist": "Dorian Concept",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/a6b91aaff58146c0e7aa8f53e2f48271/250x250-000000-80-0-0.jpg",
-          "deezerId": 3326127871,
-          "link": "https://www.deezer.com/track/3326127871"
-        },
-        {
           "rank": 10,
-          "title": "Oksem Belah Ma Asame7kom",
-          "artist": "محمد سلطان",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/a2ec8c4387006bb83c5ed26eb48f2fd9/250x250-000000-80-0-0.jpg",
-          "deezerId": 3377986941,
-          "link": "https://www.deezer.com/track/3377986941"
+          "title": "Akhok Gaybha Mn Elsefr",
+          "artist": "حمو المرشدي",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/79dd58c38a80c67183d2bdcb7e35f3aa/250x250-000000-80-0-0.jpg",
+          "deezerId": 4181963772,
+          "link": "https://www.deezer.com/track/4181963772"
         },
         {
           "rank": 11,
-          "title": "Ghareeb Haly",
-          "artist": "TUL8TE",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/39f445145249ddc36279f9a349990d76/250x250-000000-80-0-0.jpg",
-          "deezerId": 3474927211,
-          "link": "https://www.deezer.com/track/3474927211"
+          "title": "Strip My Mind",
+          "artist": "Red Hot Chili Peppers",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/a3a4028b1192c50d82a579439cbfc4af/250x250-000000-80-0-0.jpg",
+          "deezerId": 680532,
+          "link": "https://www.deezer.com/track/680532"
         },
         {
           "rank": 12,
-          "title": "Ayam Zaman",
-          "artist": "Ahmed Mekky",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/68c8f38ed6407c9f06eaca4cefd16522/250x250-000000-80-0-0.jpg",
-          "deezerId": 74461437,
-          "link": "https://www.deezer.com/track/74461437"
+          "title": "Scar Tissue",
+          "artist": "Red Hot Chili Peppers",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/5e61e8290a4d1d64ca58920656c9602d/250x250-000000-80-0-0.jpg",
+          "deezerId": 725254,
+          "link": "https://www.deezer.com/track/725254"
         },
         {
           "rank": 13,
-          "title": "Thug Luv (feat. 2pac)",
-          "artist": "Bone Thugs-N-Harmony",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/2e71cf42b3f09c3613c0cdc033897c56/250x250-000000-80-0-0.jpg",
-          "deezerId": 134649302,
-          "link": "https://www.deezer.com/track/134649302"
+          "title": "Under the Bridge",
+          "artist": "Red Hot Chili Peppers",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/5d7af03204d679ef877b9033d279d8bd/250x250-000000-80-0-0.jpg",
+          "deezerId": 725850,
+          "link": "https://www.deezer.com/track/725850"
         },
         {
           "rank": 14,
-          "title": "Ya Layaly",
-          "artist": "Sherine",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/666b8f396bf03ed6dc55468a9c8d1627/250x250-000000-80-0-0.jpg",
-          "deezerId": 660199472,
-          "link": "https://www.deezer.com/track/660199472"
+          "title": "The Longest Wave",
+          "artist": "Red Hot Chili Peppers",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/2d7eaff95342162e1e346dc8407be5d6/250x250-000000-80-0-0.jpg",
+          "deezerId": 126534877,
+          "link": "https://www.deezer.com/track/126534877"
         },
         {
           "rank": 15,
-          "title": "Leilet El Omr",
-          "artist": "Mohamed Hamaki",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/1124db1cf9c60b02da628b9c4c99a897/250x250-000000-80-0-0.jpg",
-          "deezerId": 1509103822,
-          "link": "https://www.deezer.com/track/1509103822"
+          "title": "Meen Kan Sabab",
+          "artist": "Muslim",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/39a5d0df72e764a63a1b20b6a5ff79f4/250x250-000000-80-0-0.jpg",
+          "deezerId": 1776144717,
+          "link": "https://www.deezer.com/track/1776144717"
         },
         {
           "rank": 16,
-          "title": "Saaban Aleky",
-          "artist": "Muslim",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/57b545922a6cc6674bbcc0f675854050/250x250-000000-80-0-0.jpg",
-          "deezerId": 2183980807,
-          "link": "https://www.deezer.com/track/2183980807"
+          "title": "اساهر ليلي في طيفي",
+          "artist": "محمد الشيخ",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/a4c06058357679cc12343abbb81ee2fc/250x250-000000-80-0-0.jpg",
+          "deezerId": 3283818561,
+          "link": "https://www.deezer.com/track/3283818561"
         },
         {
           "rank": 17,
-          "title": "حبيبي ليه",
-          "artist": "TUL8TE",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/8a0cfa8420e6cf468a60c721bc5bdf3d/250x250-000000-80-0-0.jpg",
-          "deezerId": 2911085421,
-          "link": "https://www.deezer.com/track/2911085421"
-        },
-        {
-          "rank": 18,
-          "title": "São Paulo",
-          "artist": "The Weeknd",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/e4b16c1afe136140bba34368357e8f05/250x250-000000-80-0-0.jpg",
-          "deezerId": 3210598411,
-          "link": "https://www.deezer.com/track/3210598411"
-        },
-        {
-          "rank": 19,
-          "title": "Daydream",
-          "artist": "Gunter Kallmann Choir",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/ea59638210ec7afebdf1fd8924caa81f/250x250-000000-80-0-0.jpg",
-          "deezerId": 3556990581,
-          "link": "https://www.deezer.com/track/3556990581"
-        },
-        {
-          "rank": 20,
           "title": "Nano",
           "artist": "TUL8TE",
           "thumb": "https://cdn-images.dzcdn.net/images/cover/d34d3a8bbf8ece9727f43fb4ceb04ff4/250x250-000000-80-0-0.jpg",
           "deezerId": 4030957121,
           "link": "https://www.deezer.com/track/4030957121"
+        },
+        {
+          "rank": 18,
+          "title": "لو تعرف",
+          "artist": "Ramy Sabry",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/ffe8ead50036a937cb47fcf82d47069e/250x250-000000-80-0-0.jpg",
+          "deezerId": 4080378181,
+          "link": "https://www.deezer.com/track/4080378181"
+        },
+        {
+          "rank": 19,
+          "title": "لاعبت الكبار",
+          "artist": "حمو المرشدي",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/cbb5f9a0779d5113d30e60ef4c231be5/250x250-000000-80-0-0.jpg",
+          "deezerId": 4271248202,
+          "link": "https://www.deezer.com/track/4271248202"
+        },
+        {
+          "rank": 20,
+          "title": "From The Heart",
+          "artist": "Armin van Buuren",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/d44e89a6b60d8fa8a897150126dd72d8/250x250-000000-80-0-0.jpg",
+          "deezerId": 90807893,
+          "link": "https://www.deezer.com/track/90807893"
         }
       ]
     },
@@ -243,10 +243,10 @@
         },
         {
           "rank": 10,
-          "title": "SUPREME",
-          "artist": "Afroto & Hamo El Morshedy",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/23/d2/1523d2aa-ef0a-ed01-9008-7013c44558fc/619165335553.jpg/100x102bb.jpg",
-          "link": "https://music.apple.com/eg/album/supreme/6815268087?i=6815268303"
+          "title": "3alam Kadaba (From The TV Series Ma Trah Lays Kama Ybdo)",
+          "artist": "Lege-Cy",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/cd/c1/c6cdc191-22a6-6395-7a3d-e28865940c38/25UM1IM22988.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/3alam-kadaba-from-the-tv-series-ma-trah-lays-kama-ybdo/1834402793?i=1834403065"
         },
         {
           "rank": 11,
@@ -257,10 +257,10 @@
         },
         {
           "rank": 12,
-          "title": "3alam Kadaba (From The TV Series Ma Trah Lays Kama Ybdo)",
-          "artist": "Lege-Cy",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/cd/c1/c6cdc191-22a6-6395-7a3d-e28865940c38/25UM1IM22988.rgb.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/3alam-kadaba-from-the-tv-series-ma-trah-lays-kama-ybdo/1834402793?i=1834403065"
+          "title": "SUPREME",
+          "artist": "Afroto & Hamo El Morshedy",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/23/d2/1523d2aa-ef0a-ed01-9008-7013c44558fc/619165335553.jpg/100x102bb.jpg",
+          "link": "https://music.apple.com/eg/album/supreme/6815268087?i=6815268303"
         },
         {
           "rank": 13,
@@ -278,17 +278,17 @@
         },
         {
           "rank": 15,
+          "title": "الحصان الاسود",
+          "artist": "Hamo El Morshedy",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/29/77/a82977fd-1546-3841-57b6-54d835dfa0ae/6221217062023_Artwork.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF/6837749888?i=6837749889"
+        },
+        {
+          "rank": 16,
           "title": "اركب الدبابه",
           "artist": "Hamo El Morshedy",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/d6/c1/f7d6c105-d70a-aa47-f9a4-2b273c579498/6221216993755_Artwork.jpg/300x300bb.jpg",
           "link": "https://music.apple.com/eg/album/%D8%A7%D8%B1%D9%83%D8%A8-%D8%A7%D9%84%D8%AF%D8%A8%D8%A7%D8%A8%D9%87/6799391412?i=6799391413"
-        },
-        {
-          "rank": 16,
-          "title": "Khalik Maaya",
-          "artist": "Amr Diab",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/be/aa/f0/beaaf038-dcc3-7cc3-0537-ff032c32594b/dj.rzniqsgh.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/khalik-maaya/582047931?i=582048008"
         },
         {
           "rank": 17,
@@ -299,24 +299,24 @@
         },
         {
           "rank": 18,
-          "title": "الحصان الاسود",
-          "artist": "Hamo El Morshedy",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/29/77/a82977fd-1546-3841-57b6-54d835dfa0ae/6221217062023_Artwork.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF/6837749888?i=6837749889"
+          "title": "Khalik Maaya",
+          "artist": "Amr Diab",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/be/aa/f0/beaaf038-dcc3-7cc3-0537-ff032c32594b/dj.rzniqsgh.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/khalik-maaya/582047931?i=582048008"
         },
         {
           "rank": 19,
+          "title": "Seneen",
+          "artist": "TUL8TE",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/8c/38/b48c3805-c878-3c15-0220-d2018e83428b/cover.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/seneen/1867566022?i=1867566024"
+        },
+        {
+          "rank": 20,
           "title": "Kelma",
           "artist": "Ramy Sabry",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/86/6b/d6866b86-9c68-5488-ea5b-b406ce47ebfb/689860602922_cover.jpg/300x300bb.jpg",
           "link": "https://music.apple.com/eg/album/kelma/1833232028?i=1833232274"
-        },
-        {
-          "rank": 20,
-          "title": "عيال جديدة لانج",
-          "artist": "Hamo El Morshedy",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/8f/72/4c8f72b1-5b27-6bf8-2ed3-6a5665e5bdb5/cover.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/%D8%B9%D9%8A%D8%A7%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%A7%D9%86%D8%AC/6781349237?i=6781349378"
         }
       ]
     }
