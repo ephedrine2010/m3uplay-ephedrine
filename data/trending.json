@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:45:06.752Z",
+  "updated": "2026-12-14T20:19:35.769Z",
   "region": "EG",
   "sources": [
     {
@@ -11,134 +11,14 @@
       "tracks": [
         {
           "rank": 1,
-          "title": "Greed",
-          "artist": "Marino",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/4fef00eca15641f6b7e996c53e2aaaeb/250x250-000000-80-0-0.jpg",
-          "deezerId": 3821325731,
-          "link": "https://www.deezer.com/track/3821325731"
+          "title": "MTMSHISH",
+          "artist": "Marwan Pablo",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/e2c63ddb51edf68671ccaa4e4ec825d5/250x250-000000-80-0-0.jpg",
+          "deezerId": 3118060711,
+          "link": "https://www.deezer.com/track/3118060711"
         },
         {
           "rank": 2,
-          "title": "WILDFLOWER",
-          "artist": "Billie Eilish",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/250x250-000000-80-0-0.jpg",
-          "deezerId": 2801558062,
-          "link": "https://www.deezer.com/track/2801558062"
-        },
-        {
-          "rank": 3,
-          "title": "Tension",
-          "artist": "Ae:ther",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/41a72fe047c557d39928ce49faf54a4a/250x250-000000-80-0-0.jpg",
-          "deezerId": 4420107441,
-          "link": "https://www.deezer.com/track/4420107441"
-        },
-        {
-          "rank": 4,
-          "title": "Dancer in the Dark",
-          "artist": "Marc philippe",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/6b5fffb3720b6170af8a465ffa97287c/250x250-000000-80-0-0.jpg",
-          "deezerId": 495846652,
-          "link": "https://www.deezer.com/track/495846652"
-        },
-        {
-          "rank": 5,
-          "title": "it`s like u can`t decide",
-          "artist": "qyurisuu",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/542e8b3650f69d01764511efea3d9400/250x250-000000-80-0-0.jpg",
-          "deezerId": 3984621211,
-          "link": "https://www.deezer.com/track/3984621211"
-        },
-        {
-          "rank": 6,
-          "title": "Aghla Al-Ghawali",
-          "artist": "Al Nather",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/51dc8de92fe1df892672e073ba77ef34/250x250-000000-80-0-0.jpg",
-          "deezerId": 711650472,
-          "link": "https://www.deezer.com/track/711650472"
-        },
-        {
-          "rank": 7,
-          "title": "Elhosan Eleswed",
-          "artist": "حمو المرشدي",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/21e07ba0ac382ec6f8948f77f3438cea/250x250-000000-80-0-0.jpg",
-          "deezerId": 4430837281,
-          "link": "https://www.deezer.com/track/4430837281"
-        },
-        {
-          "rank": 8,
-          "title": "Cough Syrup",
-          "artist": "Young The Giant",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/5a2fe3becbe67c420ae8a6544cdcafc1/250x250-000000-80-0-0.jpg",
-          "deezerId": 11080221,
-          "link": "https://www.deezer.com/track/11080221"
-        },
-        {
-          "rank": 9,
-          "title": "Shoft Kalam",
-          "artist": "Marwan Pablo",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/334c4ee30ce1a1fdae634c8677d0d34c/250x250-000000-80-0-0.jpg",
-          "deezerId": 4170855672,
-          "link": "https://www.deezer.com/track/4170855672"
-        },
-        {
-          "rank": 10,
-          "title": "Role Model",
-          "artist": "Eminem",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/2d160b4c0d72272b4f5d7f55037d4864/250x250-000000-80-0-0.jpg",
-          "deezerId": 2248438,
-          "link": "https://www.deezer.com/track/2248438"
-        },
-        {
-          "rank": 11,
-          "title": "Mind Over Matter",
-          "artist": "Young The Giant",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/0d479fc543013d0583899e259c933ba3/250x250-000000-80-0-0.jpg",
-          "deezerId": 73982632,
-          "link": "https://www.deezer.com/track/73982632"
-        },
-        {
-          "rank": 12,
-          "title": "Forget",
-          "artist": "Pogo",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/2bcf675892ed5b6d131a6b9515cd3185/250x250-000000-80-0-0.jpg",
-          "deezerId": 104068910,
-          "link": "https://www.deezer.com/track/104068910"
-        },
-        {
-          "rank": 13,
-          "title": "Mind Over Matter (Reprise)",
-          "artist": "Young The Giant",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/a79827be3d23f4ec3dc4da1291d0e583/250x250-000000-80-0-0.jpg",
-          "deezerId": 385160271,
-          "link": "https://www.deezer.com/track/385160271"
-        },
-        {
-          "rank": 14,
-          "title": "Sindibad",
-          "artist": "Al Nather",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/5780f6a35958e4b618afb00d88c7186e/250x250-000000-80-0-0.jpg",
-          "deezerId": 736736892,
-          "link": "https://www.deezer.com/track/736736892"
-        },
-        {
-          "rank": 15,
-          "title": "DO YOU LOVE ME? / سنيورة",
-          "artist": "Saint Levant",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/d7628fd7576906fc820d6decb9567758/250x250-000000-80-0-0.jpg",
-          "deezerId": 3515929451,
-          "link": "https://www.deezer.com/track/3515929451"
-        },
-        {
-          "rank": 16,
-          "title": "worry",
-          "artist": "LONOWN",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/24769c6b010de5c0a415b1116234d768/250x250-000000-80-0-0.jpg",
-          "deezerId": 3977501121,
-          "link": "https://www.deezer.com/track/3977501121"
-        },
-        {
-          "rank": 17,
           "title": "HA HA HA",
           "artist": "DAPL M",
           "thumb": "https://cdn-images.dzcdn.net/images/cover/75b9e059ffe3380c06fb5009f4bb0326/250x250-000000-80-0-0.jpg",
@@ -146,28 +26,148 @@
           "link": "https://www.deezer.com/track/4430706711"
         },
         {
+          "rank": 3,
+          "title": "Ε. Signaler",
+          "artist": "Damso",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/79ba3cd515942d1dc62f49f859a374fd/250x250-000000-80-0-0.jpg",
+          "deezerId": 354918011,
+          "link": "https://www.deezer.com/track/354918011"
+        },
+        {
+          "rank": 4,
+          "title": "Cornfield Chase",
+          "artist": "Hans Zimmer",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/4193cfd449576b01d33adeb54c2589ce/250x250-000000-80-0-0.jpg",
+          "deezerId": 1137370842,
+          "link": "https://www.deezer.com/track/1137370842"
+        },
+        {
+          "rank": 5,
+          "title": "Forévà",
+          "artist": "Tayc",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/8336275760836d906818514d4c201bcb/250x250-000000-80-0-0.jpg",
+          "deezerId": 3126493801,
+          "link": "https://www.deezer.com/track/3126493801"
+        },
+        {
+          "rank": 6,
+          "title": "Dahab",
+          "artist": "Moustafa Hagag",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/99e5ccfb263a2082938c8e875dcc6d98/250x250-000000-80-0-0.jpg",
+          "deezerId": 2170687107,
+          "link": "https://www.deezer.com/track/2170687107"
+        },
+        {
+          "rank": 7,
+          "title": "اللهم صل | Allahuma Salli",
+          "artist": "Mohammad Bashir",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/d8ad6466e594e7c068366025241f5dd6/250x250-000000-80-0-0.jpg",
+          "deezerId": 3897373911,
+          "link": "https://www.deezer.com/track/3897373911"
+        },
+        {
+          "rank": 8,
+          "title": "يا حبيبي يا مٌحمد",
+          "artist": "بدر العزي",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/35d67d221eac0ca95389b783fd527ab1/250x250-000000-80-0-0.jpg",
+          "deezerId": 3821351651,
+          "link": "https://www.deezer.com/track/3821351651"
+        },
+        {
+          "rank": 9,
+          "title": "صلى الله على محمد",
+          "artist": "نور الدين خورشيد",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/481bdab0940c4ba5caf3684b28c5e870/250x250-000000-80-0-0.jpg",
+          "deezerId": 1675149387,
+          "link": "https://www.deezer.com/track/1675149387"
+        },
+        {
+          "rank": 10,
+          "title": "WILDFLOWER",
+          "artist": "Billie Eilish",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/250x250-000000-80-0-0.jpg",
+          "deezerId": 2801558062,
+          "link": "https://www.deezer.com/track/2801558062"
+        },
+        {
+          "rank": 11,
+          "title": "When I Close My Eyes",
+          "artist": "Tom Odell",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/df6821e04c6a9ca2fb3700e47dc740c0/250x250-000000-80-0-0.jpg",
+          "deezerId": 3583054051,
+          "link": "https://www.deezer.com/track/3583054051"
+        },
+        {
+          "rank": 12,
+          "title": "Greed",
+          "artist": "Marino",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/4fef00eca15641f6b7e996c53e2aaaeb/250x250-000000-80-0-0.jpg",
+          "deezerId": 3821325731,
+          "link": "https://www.deezer.com/track/3821325731"
+        },
+        {
+          "rank": 13,
+          "title": "AUTOMATIC",
+          "artist": "Maged Hefny",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/2b23cb87c9a1bb25cafabc0425a44bdd/250x250-000000-80-0-0.jpg",
+          "deezerId": 3926851151,
+          "link": "https://www.deezer.com/track/3926851151"
+        },
+        {
+          "rank": 14,
+          "title": "Dancer in the Dark",
+          "artist": "Marc philippe",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/6b5fffb3720b6170af8a465ffa97287c/250x250-000000-80-0-0.jpg",
+          "deezerId": 495846652,
+          "link": "https://www.deezer.com/track/495846652"
+        },
+        {
+          "rank": 15,
+          "title": "Rozovoye vino",
+          "artist": "Eldzhey",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/cd2a907d325d0c73256219ad1893db7a/250x250-000000-80-0-0.jpg",
+          "deezerId": 1031372352,
+          "link": "https://www.deezer.com/track/1031372352"
+        },
+        {
+          "rank": 16,
+          "title": "Self Control",
+          "artist": "Laura Branigan",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/e8d7d2bb9f156110a5be3734c246c99a/250x250-000000-80-0-0.jpg",
+          "deezerId": 4288159,
+          "link": "https://www.deezer.com/track/4288159"
+        },
+        {
+          "rank": 17,
+          "title": "Ya Layaly",
+          "artist": "Sherine",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/666b8f396bf03ed6dc55468a9c8d1627/250x250-000000-80-0-0.jpg",
+          "deezerId": 660199472,
+          "link": "https://www.deezer.com/track/660199472"
+        },
+        {
           "rank": 18,
-          "title": "Never Give Up (From \"Lion\" Soundtrack)",
-          "artist": "Sia",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/48a4c09de71b83728933435a535928fa/250x250-000000-80-0-0.jpg",
-          "deezerId": 136338624,
-          "link": "https://www.deezer.com/track/136338624"
+          "title": "The Hardest Part",
+          "artist": "Olivia Dean",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/0f3f905b35a640121180f26a422dcfd7/250x250-000000-80-0-0.jpg",
+          "deezerId": 2338666395,
+          "link": "https://www.deezer.com/track/2338666395"
         },
         {
           "rank": 19,
-          "title": "Masha3er",
-          "artist": "Sherine",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/4b484ff10e77a521b01a39123fcdeaad/250x250-000000-80-0-0.jpg",
-          "deezerId": 439559422,
-          "link": "https://www.deezer.com/track/439559422"
+          "title": "TUTU",
+          "artist": "Marwan Pablo",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/e2c63ddb51edf68671ccaa4e4ec825d5/250x250-000000-80-0-0.jpg",
+          "deezerId": 3118060721,
+          "link": "https://www.deezer.com/track/3118060721"
         },
         {
           "rank": 20,
-          "title": "Afterski",
-          "artist": "Broiler",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/6ec477b19926c055fbc0ed74c288ff72/250x250-000000-80-0-0.jpg",
-          "deezerId": 1700102847,
-          "link": "https://www.deezer.com/track/1700102847"
+          "title": "Jro7i",
+          "artist": "Ma3iz",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/0c8663366d3649db6e60e0e65418b923/250x250-000000-80-0-0.jpg",
+          "deezerId": 3387057991,
+          "link": "https://www.deezer.com/track/3387057991"
         }
       ]
     },
@@ -250,17 +250,17 @@
         },
         {
           "rank": 11,
-          "title": "اركب الدبابه",
-          "artist": "Hamo El Morshedy",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/d6/c1/f7d6c105-d70a-aa47-f9a4-2b273c579498/6221216993755_Artwork.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/%D8%A7%D8%B1%D9%83%D8%A8-%D8%A7%D9%84%D8%AF%D8%A8%D8%A7%D8%A8%D9%87/6799391412?i=6799391413"
-        },
-        {
-          "rank": 12,
           "title": "SUPREME",
           "artist": "Afroto & Hamo El Morshedy",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/23/d2/1523d2aa-ef0a-ed01-9008-7013c44558fc/619165335553.jpg/100x102bb.jpg",
           "link": "https://music.apple.com/eg/album/supreme/6815268087?i=6815268303"
+        },
+        {
+          "rank": 12,
+          "title": "اركب الدبابه",
+          "artist": "Hamo El Morshedy",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/d6/c1/f7d6c105-d70a-aa47-f9a4-2b273c579498/6221216993755_Artwork.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/%D8%A7%D8%B1%D9%83%D8%A8-%D8%A7%D9%84%D8%AF%D8%A8%D8%A7%D8%A8%D9%87/6799391412?i=6799391413"
         },
         {
           "rank": 13,
@@ -278,38 +278,38 @@
         },
         {
           "rank": 15,
-          "title": "Men Gheir Kalam",
-          "artist": "TUL8TE",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/2f/73/2d2f739c-eb8c-fd9e-c67a-f7704d3fb66e/cover.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/men-gheir-kalam/6797576792?i=6797576801"
-        },
-        {
-          "rank": 16,
           "title": "AMARA",
           "artist": "Lege-Cy & POLYYY",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/ac/b2/b0acb2c3-9fbd-6a5f-fd27-a484295adb4b/6221217032781_Artwork.jpg/300x300bb.jpg",
           "link": "https://music.apple.com/eg/album/amara/6815736793?i=6815736795"
         },
         {
-          "rank": 17,
-          "title": "AMARA (Live)",
-          "artist": "Lege-Cy",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/11/a3/cc11a3f8-5a24-c29c-6846-942cbd6e09fc/6221217079779_Artwork.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/amara-live/6843804387?i=6843804412"
+          "rank": 16,
+          "title": "Khalik Maaya",
+          "artist": "Amr Diab",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/be/aa/f0/beaaf038-dcc3-7cc3-0537-ff032c32594b/dj.rzniqsgh.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/khalik-maaya/582047931?i=582048008"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "title": "HARAMY",
           "artist": "ZIAD ZAZA",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/83/f8/8983f889-b75e-78f8-b4f3-88bba42bf9f7/6221117236562.jpg/300x300bb.jpg",
           "link": "https://music.apple.com/eg/album/haramy/6839264768?i=6839264773"
         },
         {
+          "rank": 18,
+          "title": "Men Gheir Kalam",
+          "artist": "TUL8TE",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/2f/73/2d2f739c-eb8c-fd9e-c67a-f7704d3fb66e/cover.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/men-gheir-kalam/6797576792?i=6797576801"
+        },
+        {
           "rank": 19,
-          "title": "Khalik Maaya",
-          "artist": "Amr Diab",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/be/aa/f0/beaaf038-dcc3-7cc3-0537-ff032c32594b/dj.rzniqsgh.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/khalik-maaya/582047931?i=582048008"
+          "title": "AMARA (Live)",
+          "artist": "Lege-Cy",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/11/a3/cc11a3f8-5a24-c29c-6846-942cbd6e09fc/6221217079779_Artwork.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/amara-live/6843804387?i=6843804412"
         },
         {
           "rank": 20,
