@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:29:39.077Z",
+  "updated": "2026-12-31T11:51:40.500Z",
   "region": "EG",
   "sources": [
     {
@@ -19,38 +19,6 @@
         },
         {
           "rank": 2,
-          "title": "ياكلبش ليه قافل علي الجدع (مساء التقطيع علي شفتك)",
-          "artist": "Mostafa Elgen",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/573b7170900c1b6636e21e6bb0b79a62/250x250-000000-80-0-0.jpg",
-          "deezerId": 2288064037,
-          "link": "https://www.deezer.com/track/2288064037"
-        },
-        {
-          "rank": 3,
-          "title": "FRI(END)S",
-          "artist": "V",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/9a2ae793f31925e6f9732f6cc33ef597/250x250-000000-80-0-0.jpg",
-          "deezerId": 2701335722,
-          "link": "https://www.deezer.com/track/2701335722"
-        },
-        {
-          "rank": 4,
-          "title": "Slow Dancing",
-          "artist": "V",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/d46aa3a3b70786cb2137c878f1a76946/250x250-000000-80-0-0.jpg",
-          "deezerId": 2441497315,
-          "link": "https://www.deezer.com/track/2441497315"
-        },
-        {
-          "rank": 5,
-          "title": "News or Something",
-          "artist": "Future",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/e6cb89db53bc358a30ed768ccbba5a63/250x250-000000-80-0-0.jpg",
-          "deezerId": 926543572,
-          "link": "https://www.deezer.com/track/926543572"
-        },
-        {
-          "rank": 6,
           "title": "Christmas Tree",
           "artist": "V",
           "thumb": "https://cdn-images.dzcdn.net/images/cover/d63d9b750c5ea4621c150423e0e071c2/250x250-000000-80-0-0.jpg",
@@ -58,7 +26,23 @@
           "link": "https://www.deezer.com/track/1597143482"
         },
         {
-          "rank": 7,
+          "rank": 3,
+          "title": "Slow Dancing",
+          "artist": "V",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/d46aa3a3b70786cb2137c878f1a76946/250x250-000000-80-0-0.jpg",
+          "deezerId": 2441497315,
+          "link": "https://www.deezer.com/track/2441497315"
+        },
+        {
+          "rank": 4,
+          "title": "FRI(END)S",
+          "artist": "V",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/9a2ae793f31925e6f9732f6cc33ef597/250x250-000000-80-0-0.jpg",
+          "deezerId": 2701335722,
+          "link": "https://www.deezer.com/track/2701335722"
+        },
+        {
+          "rank": 5,
           "title": "White Christmas (with V of BTS)",
           "artist": "V",
           "thumb": "https://cdn-images.dzcdn.net/images/cover/954b6f3791858ea8eccd700c169805e6/250x250-000000-80-0-0.jpg",
@@ -66,23 +50,7 @@
           "link": "https://www.deezer.com/track/3070102191"
         },
         {
-          "rank": 8,
-          "title": "Love Me Again",
-          "artist": "V",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/d46aa3a3b70786cb2137c878f1a76946/250x250-000000-80-0-0.jpg",
-          "deezerId": 2402913845,
-          "link": "https://www.deezer.com/track/2402913845"
-        },
-        {
-          "rank": 9,
-          "title": "Blue",
-          "artist": "V",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/d46aa3a3b70786cb2137c878f1a76946/250x250-000000-80-0-0.jpg",
-          "deezerId": 2441497295,
-          "link": "https://www.deezer.com/track/2441497295"
-        },
-        {
-          "rank": 10,
+          "rank": 6,
           "title": "Rainy Days",
           "artist": "V",
           "thumb": "https://cdn-images.dzcdn.net/images/cover/d46aa3a3b70786cb2137c878f1a76946/250x250-000000-80-0-0.jpg",
@@ -90,7 +58,31 @@
           "link": "https://www.deezer.com/track/2402913835"
         },
         {
-          "rank": 11,
+          "rank": 7,
+          "title": "Snow Flower (feat. Peakboy)",
+          "artist": "V",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/2c58b8826673eec425b9cfa0a55c1538/250x250-000000-80-0-0.jpg",
+          "deezerId": 2426052305,
+          "link": "https://www.deezer.com/track/2426052305"
+        },
+        {
+          "rank": 8,
+          "title": "Blue",
+          "artist": "V",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/d46aa3a3b70786cb2137c878f1a76946/250x250-000000-80-0-0.jpg",
+          "deezerId": 2441497295,
+          "link": "https://www.deezer.com/track/2441497295"
+        },
+        {
+          "rank": 9,
+          "title": "Love Me Again",
+          "artist": "V",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/d46aa3a3b70786cb2137c878f1a76946/250x250-000000-80-0-0.jpg",
+          "deezerId": 2402913845,
+          "link": "https://www.deezer.com/track/2402913845"
+        },
+        {
+          "rank": 10,
           "title": "For Us",
           "artist": "V",
           "thumb": "https://cdn-images.dzcdn.net/images/cover/d46aa3a3b70786cb2137c878f1a76946/250x250-000000-80-0-0.jpg",
@@ -98,7 +90,7 @@
           "link": "https://www.deezer.com/track/2441497325"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "title": "Slow Dancing (Piano Ver.)",
           "artist": "V",
           "thumb": "https://cdn-images.dzcdn.net/images/cover/d46aa3a3b70786cb2137c878f1a76946/250x250-000000-80-0-0.jpg",
@@ -106,20 +98,28 @@
           "link": "https://www.deezer.com/track/2441497335"
         },
         {
-          "rank": 13,
-          "title": "Slow Dancing (FRNK Remix)",
+          "rank": 12,
+          "title": "Winter Bear",
           "artist": "V",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/a5cd5d3153db0886c70288fd2eefe5ad/250x250-000000-80-0-0.jpg",
-          "deezerId": 2506867471,
-          "link": "https://www.deezer.com/track/2506867471"
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/4abf9e93e8ce672ad7041f99776d4bd4/250x250-000000-80-0-0.jpg",
+          "deezerId": 2426052285,
+          "link": "https://www.deezer.com/track/2426052285"
+        },
+        {
+          "rank": 13,
+          "title": "Sweet Night",
+          "artist": "V",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/6062e2e5ee662622ce6dfc5ef86b0adf/250x250-000000-80-0-0.jpg",
+          "deezerId": 3991467031,
+          "link": "https://www.deezer.com/track/3991467031"
         },
         {
           "rank": 14,
-          "title": "Slow Dancing (Cautious Clay Remix)",
+          "title": "Scenery",
           "artist": "V",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/a5cd5d3153db0886c70288fd2eefe5ad/250x250-000000-80-0-0.jpg",
-          "deezerId": 2506867481,
-          "link": "https://www.deezer.com/track/2506867481"
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/279f57f6cbc6e68a98de2f1a52822db0/250x250-000000-80-0-0.jpg",
+          "deezerId": 2426044995,
+          "link": "https://www.deezer.com/track/2426044995"
         },
         {
           "rank": 15,
@@ -131,43 +131,43 @@
         },
         {
           "rank": 16,
-          "title": "Sweet Night Instrumental",
+          "title": "Slow Dancing (FRNK Remix)",
           "artist": "V",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/6062e2e5ee662622ce6dfc5ef86b0adf/250x250-000000-80-0-0.jpg",
-          "deezerId": 3991467041,
-          "link": "https://www.deezer.com/track/3991467041"
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/a5cd5d3153db0886c70288fd2eefe5ad/250x250-000000-80-0-0.jpg",
+          "deezerId": 2506867471,
+          "link": "https://www.deezer.com/track/2506867471"
         },
         {
           "rank": 17,
-          "title": "The End Of The World",
-          "artist": "SIENNA SPIRO",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/cd40c01126ad9aafe7611ed723276410/250x250-000000-80-0-0.jpg",
-          "deezerId": 4442368191,
-          "link": "https://www.deezer.com/track/4442368191"
+          "title": "Slow Dancing (Cautious Clay Remix)",
+          "artist": "V",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/a5cd5d3153db0886c70288fd2eefe5ad/250x250-000000-80-0-0.jpg",
+          "deezerId": 2506867481,
+          "link": "https://www.deezer.com/track/2506867481"
         },
         {
           "rank": 18,
-          "title": "Drôle de dame",
-          "artist": "Jul",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/d781ee0b8c53f4cfb2f272fbeecd8134/250x250-000000-80-0-0.jpg",
-          "deezerId": 410492912,
-          "link": "https://www.deezer.com/track/410492912"
+          "title": "O Ya Zoul (feat. Rotation)",
+          "artist": "O'D",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/dd4b191a547d4853b0d1b272e1075e50/250x250-000000-80-0-0.jpg",
+          "deezerId": 730779852,
+          "link": "https://www.deezer.com/track/730779852"
         },
         {
           "rank": 19,
-          "title": "Snowman",
-          "artist": "Sia",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/b6b2668d918986d82c106a5b9838f40d/250x250-000000-80-0-0.jpg",
-          "deezerId": 424438852,
-          "link": "https://www.deezer.com/track/424438852"
+          "title": "FRI(END)S (Instrumental)",
+          "artist": "V",
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/9a2ae793f31925e6f9732f6cc33ef597/250x250-000000-80-0-0.jpg",
+          "deezerId": 2701335732,
+          "link": "https://www.deezer.com/track/2701335732"
         },
         {
           "rank": 20,
-          "title": "Scenery",
+          "title": "FRI(END)S (Sped Up)",
           "artist": "V",
-          "thumb": "https://cdn-images.dzcdn.net/images/cover/279f57f6cbc6e68a98de2f1a52822db0/250x250-000000-80-0-0.jpg",
-          "deezerId": 2426044995,
-          "link": "https://www.deezer.com/track/2426044995"
+          "thumb": "https://cdn-images.dzcdn.net/images/cover/9a2ae793f31925e6f9732f6cc33ef597/250x250-000000-80-0-0.jpg",
+          "deezerId": 2701335742,
+          "link": "https://www.deezer.com/track/2701335742"
         }
       ]
     },
@@ -215,80 +215,80 @@
         },
         {
           "rank": 6,
-          "title": "Wlad ElHalal",
-          "artist": "Tamer Ashour",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/1e/cd/a11ecd2f-ee9c-16f9-b38d-e760b43afc2a/619165335423.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/wlad-elhalal/6792757012?i=6792757021"
-        },
-        {
-          "rank": 7,
           "title": "HARAMY",
           "artist": "ZIAD ZAZA",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/83/f8/8983f889-b75e-78f8-b4f3-88bba42bf9f7/6221117236562.jpg/300x300bb.jpg",
           "link": "https://music.apple.com/eg/album/haramy/6839264768?i=6839264773"
         },
         {
-          "rank": 8,
-          "title": "Matensaneesh",
-          "artist": "Bahaa Sultan",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/4c/b1/724cb14d-0467-2ce8-f8d2-10e878bdd175/196875100041.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/matensaneesh/6847016122?i=6847016123"
+          "rank": 7,
+          "title": "Wlad ElHalal",
+          "artist": "Tamer Ashour",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/1e/cd/a11ecd2f-ee9c-16f9-b38d-e760b43afc2a/619165335423.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/wlad-elhalal/6792757012?i=6792757021"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "الحصان الاسود",
           "artist": "Hamo El Morshedy",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/29/77/a82977fd-1546-3841-57b6-54d835dfa0ae/6221217062023_Artwork.jpg/300x300bb.jpg",
           "link": "https://music.apple.com/eg/album/%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF/6837749888?i=6837749889"
         },
         {
-          "rank": 10,
-          "title": "3alam Kadaba (From The TV Series Ma Trah Lays Kama Ybdo)",
-          "artist": "Lege-Cy",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/cd/c1/c6cdc191-22a6-6395-7a3d-e28865940c38/25UM1IM22988.rgb.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/3alam-kadaba-from-the-tv-series-ma-trah-lays-kama-ybdo/1834402793?i=1834403065"
+          "rank": 9,
+          "title": "Matensaneesh",
+          "artist": "Bahaa Sultan",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/4c/b1/724cb14d-0467-2ce8-f8d2-10e878bdd175/196875100041.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/matensaneesh/6847016122?i=6847016123"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "title": "El Hazz",
           "artist": "Wegz",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/f0/ec/33f0ece3-d007-4cdd-03b7-de6dfaa1442b/199806680476.jpg/300x300bb.jpg",
           "link": "https://music.apple.com/eg/album/el-hazz/6822433775?i=6822434904"
         },
         {
-          "rank": 12,
-          "title": "Men Gheir Kalam",
-          "artist": "TUL8TE",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/2f/73/2d2f739c-eb8c-fd9e-c67a-f7704d3fb66e/cover.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/men-gheir-kalam/6797576792?i=6797576801"
-        },
-        {
-          "rank": 13,
-          "title": "عشان بحبك",
-          "artist": "Amr Mostafa, Hamo El Morshedy & Wezza Montaser",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/09/1b/9f091b0a-2bad-4413-0ebf-4f6e7df65452/6221117233622.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/%D8%B9%D8%B4%D8%A7%D9%86-%D8%A8%D8%AD%D8%A8%D9%83/6811945693?i=6811945696"
-        },
-        {
-          "rank": 14,
+          "rank": 11,
           "title": "حبيبى امستمع",
           "artist": "Hamo El Morshedy",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/2e/79/fb2e79cd-c96f-1db3-1a3d-1a150abb496f/6221217057012_Artwork.jpg/300x300bb.jpg",
           "link": "https://music.apple.com/eg/album/%D8%AD%D8%A8%D9%8A%D8%A8%D9%89-%D8%A7%D9%85%D8%B3%D8%AA%D9%85%D8%B9/6832012484?i=6832012486"
         },
         {
-          "rank": 15,
-          "title": "Merayt El Hob",
-          "artist": "Tamer Ashour",
-          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/1e/cd/a11ecd2f-ee9c-16f9-b38d-e760b43afc2a/619165335423.jpg/300x300bb.jpg",
-          "link": "https://music.apple.com/eg/album/merayt-el-hob/6792757012?i=6792757014"
+          "rank": 12,
+          "title": "3alam Kadaba (From The TV Series Ma Trah Lays Kama Ybdo)",
+          "artist": "Lege-Cy",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/cd/c1/c6cdc191-22a6-6395-7a3d-e28865940c38/25UM1IM22988.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/3alam-kadaba-from-the-tv-series-ma-trah-lays-kama-ybdo/1834402793?i=1834403065"
         },
         {
-          "rank": 16,
+          "rank": 13,
+          "title": "Men Gheir Kalam",
+          "artist": "TUL8TE",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/2f/73/2d2f739c-eb8c-fd9e-c67a-f7704d3fb66e/cover.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/men-gheir-kalam/6797576792?i=6797576801"
+        },
+        {
+          "rank": 14,
+          "title": "عشان بحبك",
+          "artist": "Amr Mostafa, Hamo El Morshedy & Wezza Montaser",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/09/1b/9f091b0a-2bad-4413-0ebf-4f6e7df65452/6221117233622.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/%D8%B9%D8%B4%D8%A7%D9%86-%D8%A8%D8%AD%D8%A8%D9%83/6811945693?i=6811945696"
+        },
+        {
+          "rank": 15,
           "title": "Khalik Maaya",
           "artist": "Amr Diab",
           "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/be/aa/f0/beaaf038-dcc3-7cc3-0537-ff032c32594b/dj.rzniqsgh.jpg/300x300bb.jpg",
           "link": "https://music.apple.com/eg/album/khalik-maaya/582047931?i=582048008"
+        },
+        {
+          "rank": 16,
+          "title": "Merayt El Hob",
+          "artist": "Tamer Ashour",
+          "thumb": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/1e/cd/a11ecd2f-ee9c-16f9-b38d-e760b43afc2a/619165335423.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/eg/album/merayt-el-hob/6792757012?i=6792757014"
         },
         {
           "rank": 17,
